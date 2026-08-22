@@ -2,11 +2,23 @@
 
 Toggles the SACD flag on the PS3 BD drive over ATAPI
 
-Confirmed working on BMD-006 and older drives (`PS-SYSTEM 302R`). Needs a CFW with lv2 peek/poke available.
+Needs a CFW with lv2 peek/poke available.
 
 **Run it on CEX** DEX firmware has no SACD support built in, so the flag can be set from DEX and read back correctly while the disc still comes up as its CD layer. Same drive, same flag, same tool, swap to CEX and the disc is presented.
 
 There is no firmware-specific offset to look up: the access check is found by scanning lv2 for its instruction sequence.
+
+## Drive Compatibility
+
+| Drive | Daughterboard | Compatible? |
+|---------------|---------------|-------------|
+| BD-400 | BMD-001 | Yes |
+| BD-400 | BMD-002 | Yes |
+| BD-410 | BMD-003 | Yes |
+| BD-410 | BMD-006 | Yes |
+| BD-410 | BMD-011 | No (Renesas chipset) |
+| BD-410 | BMD-021 | UNTESTED, 24 pin SATA connector with Sony chipset and onboard SPI NOR flash, should theoretically work |
+| BD-410 | BMD-031 | No (Renesas chipset) |
 
 ## Menu
 
