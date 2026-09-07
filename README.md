@@ -2,7 +2,7 @@
 
 Toggles the SACD flag on the PS3 BD drive over ATAPI
 
-Needs a CFW with lv2 peek/poke available.
+Needs a CFW with lv1 peek/poke available.
 
 **Run it on CEX** DEX firmware has no SACD support built in, so the flag can be set from DEX and read back correctly while the disc still comes up as its CD layer. Same drive, same flag, same tool, swap to CEX and the disc is presented.
 
